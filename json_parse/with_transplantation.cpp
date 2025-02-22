@@ -23,6 +23,10 @@ void parse_ways_with_transplantation(TravelInfo& info, std::ofstream& file) {
             continue;
         }
 
+        if (segment["transport_types"].size() != 2) {
+            continue;
+        }
+
         dump_answer_with(std::cout, segment, info);
         dump_answer_with(file, segment, info);
 
